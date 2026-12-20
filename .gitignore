@@ -1,0 +1,6 @@
+work/
+__pycache__/
+catalog.parquet
+history.parquet
+requests.parquet
+requests_extra.parquet

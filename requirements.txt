@@ -1,0 +1,6 @@
+polars==2.0.0
+pyarrow==25.0.1
+numpy==2.2.6
+scipy==1.15.3
+lightgbm==4.7.0
+implicit==0.7.3
