@@ -1,4 +1,4 @@
-"Метрики для SOLUTION - обучение на 2−5 днях, проверка на −1 дне"
+"Метрики для README - обучение на 2−5 днях, проверка на −1 дне"
 import importlib, polars as pl, numpy as np
 from common import *
 from metrics import per_request, ndcg_recall
